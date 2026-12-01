@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca da Turma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Biblioteca da Turma</h1>
+        <p class="subtitulo">Controle de acervo da disciplina de Programação Web</p>
+
+        <div id="aviso" class="aviso"></div>
+
+        <div class="caixa">
+            <h2 id="titulo-form">Adicionar Livro</h2>
+            <form id="form-livro">
+                <input type="hidden" id="livro-id">
+
+                <div class="linha-inputs">
+                    <div class="grupo">
+                        <label for="titulo">Título *</label>
+                        <input type="text" id="titulo" placeholder="Ex: Clean Code">
+                    </div>
+
+                    <div class="grupo">
+                        <label for="autor">Autor *</label>
+                        <input type="text" id="autor" placeholder="Ex: Robert Martin">
+                    </div>
+                </div>
+
+                <div class="linha-inputs">
+                    <div class="grupo">
+                        <label for="ano">Ano *</label>
+                        <input type="number" id="ano" placeholder="Ex: 2008">
+                    </div>
+
+                    <div class="grupo">
+                        <label for="categoria">Categoria *</label>
+                        <input type="text" id="categoria" placeholder="Ex: Programação">
+                    </div>
+
+                    <div class="grupo">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="Disponível">Disponível</option>
+                            <option value="Emprestado">Emprestado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" id="btn-salvar">Salvar</button>
+                    <button type="button" id="btn-cancelar" class="btn-cinza" style="display: none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="caixa">
+            <div class="topo-tabela">
+                <h2>Livros Cadastrados</h2>
+                <input type="text" id="campo-busca" placeholder="Pesquisar título, autor ou categoria...">
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Ano</th>
+                        <th>Categoria</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-corpo"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
